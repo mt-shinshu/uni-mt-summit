@@ -79,7 +79,7 @@ python3 -m http.server 8080
 3. **Settings → Pages** で Source を **Deploy from a branch**、Branch を **main / (root)** にして Save
 
 ### 独自ドメイン uni-mt-summit.jp
-現在は `https://atm081216.github.io/uni-mt-summit/` で公開中です。サイト内のURL（OGP・canonical・sitemap）は、ドメイン取得後を見越して `https://uni-mt-summit.jp/` で設定しています（そのため、ドメインを付けるまではSNSでシェアしたときのサムネイル画像が出ません）。
+現在は GitHub Pages の仮URLで公開中です。サイト内のURL（OGP・canonical・sitemap）は、ドメイン取得後を見越して `https://uni-mt-summit.jp/` で設定しています（そのため、ドメインを付けるまではSNSでシェアしたときのサムネイル画像が出ません）。
 
 1. ドメイン `uni-mt-summit.jp` を取得（年数千円程度）
 2. ドメイン会社のDNS設定
