@@ -79,6 +79,12 @@
           (o.url ? '<a href="' + esc(o.url) + '" target="_blank" rel="noopener">公式アカウント →</a>' : "") + '</div></article>';
       }).join("");
     },
+    supporters: function (d) {
+      return (d.supporters || []).map(function (p) {
+        var inner = (p.logo ? '<img src="' + esc(p.logo) + '" alt="' + (p.showName ? "" : esc(p.name)) + '">' : "") + (p.showName || !p.logo ? '<span class="partner-name">' + esc(p.name) + '</span>' : "");
+        return '<li><a class="supporter" href="' + esc(p.url) + '" target="_blank" rel="noopener" aria-label="' + esc(p.name) + '（公式サイトへ）">' + inner + '</a></li>';
+      }).join("");
+    },
     partners: function (d) {
       return (d.partners || []).map(function (p) {
         var inner = p.logo ? '<img src="' + esc(p.logo) + '" alt="' + esc(p.name) + '">' : '<span class="partner-name">' + esc(p.name) + '</span>';

@@ -370,6 +370,10 @@ body.nav-open .nav-toggle { color: var(--white); }
 .partner-logos a:hover { border-color: var(--teal); transform: translateY(-2px); }
 .partner-logos img { max-height: 64px; max-width: 88%; width: auto; height: auto; object-fit: contain; }
 .partner-name { font-family: var(--f-display); font-weight: 900; font-size: 1.15rem; color: var(--ink); }
+.partners-block + .partners-block { margin-top: 48px; }
+.partner-logos a.supporter { gap: 16px; }
+.partner-logos a.supporter img { height: 56px; width: 56px; max-width: none; }
+.partner-logos a.supporter .partner-name { font-size: 1.4rem; letter-spacing: .08em; }
 .footer-org a { color: inherit; }
 
 /* ---------- footer ---------- */

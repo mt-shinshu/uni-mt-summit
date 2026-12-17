@@ -277,5 +277,14 @@
     }
   ],
   "boothUrl": "https://forms.gle/UFQQKfBMYVmSaPKT8",
-  "_boothUrl_memo": "学生ブース出展の申込フォーム（Googleフォーム）。空にするとボタンが消えます。"
+  "_boothUrl_memo": "学生ブース出展の申込フォーム（Googleフォーム）。空にするとボタンが消えます。",
+  "supporters": [
+    {
+      "name": "松本市",
+      "logo": "",
+      "url": "https://www.city.matsumoto.nagano.jp/",
+      "showName": true
+    }
+  ],
+  "_supporters_memo": "後援団体。logo にロゴ画像のパス（例：assets/logo/matsumoto.png）を入れるとマークも表示。市章は使用許可を取ってから入れること。url はリンク先。"
 }
