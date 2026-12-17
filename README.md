@@ -79,17 +79,16 @@ python3 -m http.server 8080
 3. **Settings → Pages** で Source を **Deploy from a branch**、Branch を **main / (root)** にして Save
 
 ### 独自ドメイン uni-mt-summit.jp
-サイト内のURL（OGP・canonical・sitemap）は `https://uni-mt-summit.jp/` で設定済み、`CNAME` ファイルも入っています。
+現在は `https://atm081216.github.io/uni-mt-summit/` で公開中です。サイト内のURL（OGP・canonical・sitemap）は、ドメイン取得後を見越して `https://uni-mt-summit.jp/` で設定しています（そのため、ドメインを付けるまではSNSでシェアしたときのサムネイル画像が出ません）。
 
 1. ドメイン `uni-mt-summit.jp` を取得（年数千円程度）
 2. ドメイン会社のDNS設定
    - Aレコード（@）：`185.199.108.153` / `185.199.109.153` / `185.199.110.153` / `185.199.111.153`
    - CNAMEレコード（www）：`<GitHubアカウント名>.github.io`
-3. GitHubの Settings → Pages → Custom domain に `uni-mt-summit.jp` を入力して Save
+3. GitHubの Settings → Pages → Custom domain に `uni-mt-summit.jp` を入力して Save（GitHubが自動で `CNAME` ファイルを作ります）
 4. 反映されたら「Enforce HTTPS」にチェック
 
 詳しくは [GitHub公式ドキュメント](https://docs.github.com/ja/pages/configuring-a-custom-domain-for-your-github-pages-site)。
-※ドメイン取得前に `github.io` のURLで試すときは、`CNAME` ファイルを一時的に消してください（残っているとドメインに転送されて表示できません）。
 
 Netlifyの場合は「Add new site → Deploy manually」にフォルダをドラッグするだけで公開できます。
 
@@ -108,7 +107,6 @@ ums-website/
 ├─ js/main.js       site.json を読み込んで表示するプログラム
 ├─ assets/          画像・ロゴ
 ├─ robots.txt / sitemap.xml   検索エンジン向け
-├─ CNAME            独自ドメイン設定
 └─ .nojekyll        GitHub Pages用（消さない）
 ```
 
