@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://uni-mt-summit.jp/sitemap.xml

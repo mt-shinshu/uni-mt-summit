@@ -1,0 +1,281 @@
+{
+  "_README": "このファイルを書き換えるとサイトの文章が変わります。\"\" の中だけを編集。行末のカンマ（,）を消さないこと。改行は「。」のあとで自動。好きな位置で改行したいときは \\n を書く。保存前に https://jsonlint.com で確認すると安心です。",
+  "event": {
+    "date": "2027-03-13",
+    "dateLabel": "3.13",
+    "year": "2027",
+    "week": "SAT",
+    "time": "10:00–16:00",
+    "venue": "あがたの森公園",
+    "city": "長野県松本市",
+    "fee": "入場無料"
+  },
+  "hero": {
+    "lines": [
+      "全国の山岳部が、",
+      "松本に集まる日。"
+    ],
+    "sub": "全国の山岳部・ワンゲル部・探検部が、松本に大集合。山の話をして、競って、仲良くなろう。"
+  },
+  "intro": {
+    "vertical": "集い 語り 交わる",
+    "lead": "山の話、思いっきり\nしませんか。",
+    "text": [
+      "部活をやっていると、他大学の山岳部と話す機会ってなかなかないですよね。どんな山に行ってるんだろう。冬山の装備ってどうしてる？ そんな話を、全国の山好きな学生と気軽にできる一日をつくりました。",
+      "トークを聞いて、大学山岳杯で汗をかいて、ブースをのぞいて。帰るころには、他大学に山仲間ができている。そんな一日にしたいと思っています。",
+      "企画しているのは、みなさんと同じように山に通っている学生です。3月13日、松本で待ってます！"
+    ],
+    "image": "assets/img/intro.jpg"
+  },
+  "contents": [
+    {
+      "id": "talk",
+      "en": "TALK SESSION",
+      "title": "トークセッション",
+      "catch": "部活じゃ聞けない、山の話。",
+      "text": "同世代の山岳部のリアルな話から、山小屋や登山道を守る人、山の医療の現場まで。気になる話があったら、終わったあとに登壇者のブースへ話しかけに行ってみてください。",
+      "image": "assets/img/talk.jpg",
+      "listTitle": "テーマ（予定）",
+      "list": [
+        "大学・高校山岳部のリアル",
+        "松本で働き、暮らす人にとっての山",
+        "「登る人」から「山を支える人」へ",
+        "遭難事故ゼロを、大学山岳部みんなで"
+      ],
+      "note": "登壇者は決まり次第、公式Instagramで発表します。",
+      "button": null
+    },
+    {
+      "id": "cup",
+      "en": "UNIVERSITY CUP",
+      "title": "大学山岳杯",
+      "catch": "部練の成果、ここで見せよう。",
+      "text": "パッキングからテント設営、山の知識まで。チームの総合力で競う大学対抗戦です。いつもの部練がそのまま武器になります。優勝を狙うのはもちろん、他大学のやり方を間近で見られるのもおもしろいところ。",
+      "image": "assets/img/cup.jpg",
+      "listTitle": "大会のかたち",
+      "list": [
+        "4人1組のチーム戦",
+        "体力種目×知識種目の総合点で勝負",
+        "上位チームには山道具などの賞品を予定",
+        "参加無料・エントリー制",
+        "申込締切：2027年1月20日"
+      ],
+      "note": "",
+      "button": {
+        "label": "大学山岳杯にエントリーする",
+        "url": "https://forms.gle/DVMuiG1AgXsc2pER6"
+      },
+      "infoButton": {
+        "label": "詳しくはInstagramで",
+        "url": "https://www.instagram.com/share/D9zfrmZAT"
+      }
+    },
+    {
+      "id": "booth",
+      "en": "BOOTH",
+      "title": "ブース",
+      "catch": "部の「自慢」、持ってきて。",
+      "text": "山行記録、写真、部の歴史、山ごはんのレシピ、使い込んだ装備。各部の色が出るブースが並べば、会場はまるごと山岳部の文化祭。気になる部があったら、どんどん話しかけてみてください。",
+      "image": "assets/img/booth.jpg",
+      "listTitle": "ブースの種類",
+      "list": [
+        "学生ブース｜各大学の山岳部・ワンゲル部・探検部（出展無料・募集中）"
+      ],
+      "note": "",
+      "button": {
+        "label": "学生ブースに申し込む",
+        "url": "https://forms.gle/UFQQKfBMYVmSaPKT8"
+      },
+      "infoButton": {
+        "label": "詳しくはInstagramで",
+        "url": "https://www.instagram.com/share/Hi4_M7Ycw"
+      }
+    }
+  ],
+  "info": [
+    {
+      "label": "日時",
+      "value": "2027年3月13日（土）10:00〜16:00"
+    },
+    {
+      "label": "会場",
+      "value": "あがたの森公園（長野県松本市）"
+    },
+    {
+      "label": "入場",
+      "value": "無料・申込不要"
+    },
+    {
+      "label": "対象",
+      "value": "大学の山岳部・ワンダーフォーゲル部・探検部など。部に入っていなくても大丈夫。山が好きなら、ぜひ来てください。一般の方も来場できます。"
+    },
+    {
+      "label": "雨天時",
+      "value": "小雨なら開催。悪天候の場合は中止します（本サイトと公式Instagramでお知らせします）。"
+    },
+    {
+      "label": "主催",
+      "value": "一般社団法人ALPS OUTDOOR SUMMIT"
+    },
+    {
+      "label": "後援",
+      "value": "松本市",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+    },
+    {
+      "label": "企画運営",
+      "value": "学生団体Mt.（マウント）"
+    }
+  ],
+  "join": [
+    {
+      "what": "遊びに来る",
+      "how": "申込不要。当日そのまま会場へどうぞ。"
+    },
+    {
+      "what": "大学山岳杯に出る",
+      "how": "4人1組でエントリー。締切は2027年1月20日です。"
+    },
+    {
+      "what": "学生ブースを出す",
+      "how": "出展無料。申込フォームから申し込めます。"
+    }
+  ],
+  "entryFormUrl": "https://forms.gle/DVMuiG1AgXsc2pER6",
+  "_entryFormUrl_memo": "大学山岳杯のGoogleフォームURL。空にすると「受付開始前」表示になります。",
+  "upcoming": [
+    {
+      "when": "2026.12.09",
+      "done": true,
+      "title": "第1回オンライン交流会",
+      "text": "全国から24人・17大学が集まって開催しました。参加してくれたみなさん、ありがとうございました！",
+      "link": "report-online-1.html",
+      "linkLabel": "レポートを読む"
+    },
+    {
+      "when": "2026.12.12〜",
+      "done": false,
+      "title": "大学山岳杯 エントリー受付",
+      "text": "4人1組でエントリー。締切は2027年1月20日です。"
+    },
+    {
+      "when": "受付中",
+      "done": false,
+      "title": "学生ブース 出展受付",
+      "text": "各部の活動を紹介するブースを受付中。出展は無料です。"
+    },
+    {
+      "when": "COMING SOON",
+      "done": false,
+      "title": "登壇者・参加大学の発表",
+      "text": "トークセッションの登壇者や、参加が決まった大学・部をInstagramで紹介していきます。"
+    },
+    {
+      "when": "2027.3.13",
+      "done": false,
+      "title": "大学山岳SUMMIT 当日",
+      "text": "あがたの森公園で会いましょう！"
+    }
+  ],
+  "sns": {
+    "instagram": {
+      "label": "大学山岳SUMMIT 公式",
+      "id": "@uni.mt.summit",
+      "url": "https://www.instagram.com/uni.mt.summit/"
+    },
+    "instagramSub": {
+      "label": "学生団体Mt. 公式",
+      "id": "@mt._shinshu",
+      "url": "https://www.instagram.com/mt._shinshu/"
+    },
+    "instagramEmbedPostUrl": "",
+    "instagramAos": {
+      "label": "ALPS OUTDOOR SUMMIT 公式",
+      "id": "@alpsoutdoorsummit",
+      "url": "https://www.instagram.com/alpsoutdoorsummit/"
+    }
+  },
+  "faq": [
+    {
+      "q": "部に入っていなくても行けますか？",
+      "a": "もちろん大丈夫です。山が好きなら大歓迎。一般の方も来場できます。"
+    },
+    {
+      "q": "学生の参加にお金はかかりますか？",
+      "a": "学生のみなさんの参加は無料です。来場は申込不要。大学山岳杯への出場と学生ブースの出展も無料ですが、事前の申し込みが必要です。"
+    },
+    {
+      "q": "雨の場合は？",
+      "a": "小雨なら開催します。悪天候の場合は中止とし、本サイトと公式Instagramでお知らせします。"
+    },
+    {
+      "q": "タイムテーブルや登壇者は？",
+      "a": "決まり次第、公式Instagram（@uni.mt.summit）で発表します。"
+    },
+    {
+      "q": "そのほかの質問は？",
+      "a": "公式InstagramのDMで気軽に聞いてください。"
+    }
+  ],
+  "access": {
+    "address": "長野県松本市県3-2102-15",
+    "train": "JR松本駅から徒歩約20分",
+    "mapImage": "assets/img/access-map.jpg",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%82%E3%81%8C%E3%81%9F%E3%81%AE%E6%A3%AE%E5%85%AC%E5%9C%92"
+  },
+  "contact": [
+    {
+      "label": "参加・一般のお問い合わせ",
+      "org": "学生団体Mt.",
+      "email": "Mt.shinshu@gmail.com"
+    },
+    {
+      "label": "パートナー（協賛）・企業・メディア",
+      "org": "一般社団法人ALPS OUTDOOR SUMMIT",
+      "email": "info@alpsoutdoorsummit.jp"
+    }
+  ],
+  "partner": {
+    "lead": "全国の山を登る学生と、出会いませんか。",
+    "values": [
+      {
+        "title": "全国の山好き学生に会える",
+        "text": "当日は全国の山岳部・ワンゲル部・探検部の学生が松本に集まります。直接顔を合わせて話せる、めずらしい場です。"
+      },
+      {
+        "title": "一緒に一日をつくる",
+        "text": "大学山岳杯の賞品やステージなど、学生と一緒にイベントを盛り上げる関わり方をご相談いただけます。"
+      },
+      {
+        "title": "顔の見える関係を",
+        "text": "広告を出して終わりではなく、学生と直接話して、お互いの顔が見える関係をつくれます。"
+      }
+    ],
+    "field": {
+      "title": "山の現場の皆さまへ",
+      "text": "山小屋、登山道整備団体、自治体の皆さまと、学生が「支える側」として関われる機会を一緒につくりたいと考えています。ブース出展やトークセッションへの参加など、ぜひご相談ください。"
+    },
+    "note": "パートナー（協賛）の内容は、下の概要資料をご覧ください。ご質問・ご相談はメールでお気軽にどうぞ。",
+    "overviewUrl": "https://drive.google.com/file/d/1hFws96fN7IIuWprItUDZoH-T9gvfNPsW/view?usp=sharing"
+  },
+  "_partners_memo": "パートナーのロゴは assets/logo/partners/ に置き、logo にそのパス（例：assets/logo/partners/yamasa.png）を書く。url はロゴを押したときの移動先。logo が空なら社名の文字で表示。",
+  "partners": [
+    {
+      "name": "株式会社ヤマサ",
+      "logo": "assets/logo/partners/yamasa.png",
+      "url": "https://www.s-yamasa.co.jp/"
+    },
+    {
+      "name": "サスナカ通信工業株式会社",
+      "logo": "assets/logo/partners/sasunaka.png",
+      "url": "https://www.sasunaka.co.jp/"
+    },
+    {
+      "name": "オーイケ",
+      "logo": "assets/logo/partners/ooike.png",
+      "url": "https://www.ooike.net/"
+    }
+  ],
+  "boothUrl": "https://forms.gle/UFQQKfBMYVmSaPKT8",
+  "_boothUrl_memo": "学生ブース出展の申込フォーム（Googleフォーム）。空にするとボタンが消えます。"
+}
