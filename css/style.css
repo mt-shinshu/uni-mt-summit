@@ -131,6 +131,7 @@ body.nav-open .nav-toggle { color: var(--white); }
 
 /* ---------- section heads ---------- */
 .sec-head { margin-bottom: 40px; }
+.partner-overview-btn { margin: -12px 0 40px; }
 .sec-en { font-family: var(--f-num); font-weight: 700; font-size: 1rem; letter-spacing: .28em; color: var(--teal); display: flex; align-items: center; gap: 12px; }
 .sec-en::before { content: ""; width: 28px; height: 2px; background: currentColor; }
 .sec-title { font-size: clamp(1.9rem, 7vw, 3.2rem); margin-top: 8px; }
